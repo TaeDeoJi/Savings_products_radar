@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 17:41",
+ "updated_at": "2026-12-03 20:13",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2987,26 +2987,26 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.29,
-     "intr_rate2": 3.49
+     "intr_rate": 3.31,
+     "intr_rate2": 3.51
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.98,
-     "intr_rate2": 3.18
+     "intr_rate": 2.99,
+     "intr_rate2": 3.19
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.75,
-     "intr_rate2": 2.95
+     "intr_rate": 2.77,
+     "intr_rate2": 2.97
     }
    ],
-   "best_rate": 3.49,
-   "best_base_rate": 3.29,
+   "best_rate": 3.51,
+   "best_base_rate": 3.31,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EB%AF%B8%EC%A6%88%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3030,47 +3030,47 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.58,
-     "intr_rate2": 2.68
+     "intr_rate": 2.59,
+     "intr_rate2": 2.69
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.91,
-     "intr_rate2": 3.01
+     "intr_rate": 2.93,
+     "intr_rate2": 3.03
     },
     {
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.21,
-     "intr_rate2": 3.31
+     "intr_rate": 3.23,
+     "intr_rate2": 3.33
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.19,
-     "intr_rate2": 3.39
+     "intr_rate": 3.21,
+     "intr_rate2": 3.41
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.88,
-     "intr_rate2": 3.08
+     "intr_rate": 2.89,
+     "intr_rate2": 3.09
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.65,
-     "intr_rate2": 2.85
+     "intr_rate": 2.67,
+     "intr_rate2": 2.87
     }
    ],
-   "best_rate": 3.39,
-   "best_base_rate": 3.19,
+   "best_rate": 3.41,
+   "best_base_rate": 3.21,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%AA%A8%EC%95%84Dream%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3094,12 +3094,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.19,
-     "intr_rate2": 3.69
+     "intr_rate": 3.21,
+     "intr_rate2": 3.71
     }
    ],
-   "best_rate": 3.69,
-   "best_base_rate": 3.19,
+   "best_rate": 3.71,
+   "best_base_rate": 3.21,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EA%B5%BF%EC%8A%A4%ED%83%80%ED%8A%B8%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3659,33 +3659,33 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.62,
-     "intr_rate2": 3.62
+     "intr_rate": 3.64,
+     "intr_rate2": 3.64
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.52,
-     "intr_rate2": 3.52
+     "intr_rate": 3.53,
+     "intr_rate2": 3.53
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.3,
-     "intr_rate2": 3.3
+     "intr_rate": 3.34,
+     "intr_rate2": 3.34
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.18,
-     "intr_rate2": 3.18
+     "intr_rate": 3.22,
+     "intr_rate2": 3.22
     }
    ],
-   "best_rate": 3.62,
-   "best_base_rate": 3.62,
+   "best_rate": 3.64,
+   "best_base_rate": 3.64,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EB%8D%94%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%8B%A4%EC%84%B8%EA%B8%88%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -3709,22 +3709,22 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.93,
-     "intr_rate2": 2.93
+     "intr_rate": 2.92,
+     "intr_rate2": 2.92
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.28,
-     "intr_rate2": 3.28
+     "intr_rate": 3.29,
+     "intr_rate2": 3.29
     },
     {
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.63,
-     "intr_rate2": 3.63
+     "intr_rate": 3.64,
+     "intr_rate2": 3.64
     },
     {
      "save_trm": 12,
@@ -3734,8 +3734,8 @@
      "intr_rate2": 3.58
     }
    ],
-   "best_rate": 3.63,
-   "best_base_rate": 3.63,
+   "best_rate": 3.64,
+   "best_base_rate": 3.64,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -4365,19 +4365,19 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.3,
-     "intr_rate2": 3.75
+     "intr_rate": 3.4,
+     "intr_rate2": 3.85
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.46,
-     "intr_rate2": 3.91
+     "intr_rate": 3.56,
+     "intr_rate2": 4.01
     }
    ],
-   "best_rate": 3.91,
-   "best_base_rate": 3.46,
+   "best_rate": 4.01,
+   "best_base_rate": 3.56,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%88%98%ED%98%91%EC%9D%80%ED%96%89%20Sh%ED%95%B4%EC%96%91%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1Zero%21%EC%98%88%EA%B8%88%0A%28%EB%A7%8C%EA%B8%B0%EC%9D%BC%EC%8B%9C%EC%A7%80%EA%B8%89%EC%8B%9D%29",
    "first_seen": "2026-07-31",
@@ -4401,26 +4401,26 @@
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.6,
-     "intr_rate2": 3.6
+     "intr_rate": 3.65,
+     "intr_rate2": 3.65
     },
     {
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.75,
-     "intr_rate2": 3.75
+     "intr_rate": 3.8,
+     "intr_rate2": 3.8
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.91,
-     "intr_rate2": 3.91
+     "intr_rate": 3.96,
+     "intr_rate2": 3.96
     }
    ],
-   "best_rate": 3.91,
-   "best_base_rate": 3.91,
+   "best_rate": 3.96,
+   "best_base_rate": 3.96,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%88%98%ED%98%91%EC%9D%80%ED%96%89%20%ED%97%A4%EC%9D%B4%28Hey%29%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -4444,12 +4444,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.96,
-     "intr_rate2": 4.01
+     "intr_rate": 3.06,
+     "intr_rate2": 4.11
     }
    ],
-   "best_rate": 4.01,
-   "best_base_rate": 2.96,
+   "best_rate": 4.11,
+   "best_base_rate": 3.06,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%88%98%ED%98%91%EC%9D%80%ED%96%89%20Sh%EC%B2%AB%EB%A7%8C%EB%82%A8%EC%9A%B0%EB%8C%80%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -4630,6 +4630,48 @@
  "news": [
   {
    "title": "우리은행, ‘우대조건 골라 담는 적금’ 출시…최고 연 8% - BI KOREA",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uSWx3cWhmcHoydVI2bTlmRnZTQVM5TUJiMTNvWmZPRmJKOHpFZ181TmZRVUhISF9pT2NoNXVhZHhneTF3c2Y0UGR5QTR3S0oxLXozVDM2QzRETzZJYkxmdU1BbnllUQ?oc=5",
+   "source": "BI KOREA",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "우리은행, 우대조건도 ‘내 맘대로’…최고 연 8% 적금 출시 - 스트레이트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GeFZZTERPekM0VENmMDFyNzJQUklOck1wSFgwVWp5WkQzSFFzRVdWMUw3ekRhSEV4Q0VTYjg0YWh3c0tHNWs5OVhKalNGbHd2emxrLUo1cjRlcHp3SEs3QjdmWFNfRTBYN1RLeUFrQWY0MHlWRGNn0gF3QVVfeXFMTkZ4VllMRE96QzRUQ2YwMXI3MlBSSU5yTXBIWDBVanlaRDNIUXNFV1YxTDd6RGFIRXhDRVNiODRhaHdzS0c1azk5WEpqU0Zsd3Z6bGstSjVyNGVwendISzdCN2ZYU19FMFg3VEt5QWtBZjQweVZEY2c?oc=5",
+   "source": "스트레이트뉴스",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, 최고 연 8% ‘우리 FIT 적금’ 출시 - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91Q3hCVXVPNVBRNDFuX3c4dkNXX3ZUa3hzcENpa1hLV2lsZzlOWkdKX0NCbURUTEtPUHJfZzBxc3NsUjhWQU5OMmJXRGxNa182MHJfcDR0SVhJU2dUMVZOSGR3?oc=5",
+   "source": "디지털데일리",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, 예금금리 상향…최고 8% 적금 출시 - 팩트인뉴스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IRW95cm5VWnl5V1RoOUxveFNIc2Y3TjNRdEN6S1gwOV9IVFktN3BZVlBJMDJMejI5WUJmMV9HN2JFY19rYUhveHkweVZORUYxVWRhTTViMXVOaU9Ydm1vWF9PVUxiZ2JXU3hjak9wRm_SAXRBVV95cUxQbXVvYk8yZ0lRTFRKaDJsWnZqQU95UjFfaXJXT2N0dDk0SG1BWHNUZ25pNkVtZGZKUXd2NFBLelZMdnRtSlJJZF9QaENYak5Vdmhmb3Vpd0tUYXBobDNYRW5pczdoWkZGbVRkbVZWcWhNb0NXZQ?oc=5",
+   "source": "팩트인뉴스",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리銀, 우대조건 골라 담는 적금 출시...최고 연 8% - press24(프레스24)",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03dThERllXeWJUeHN0aXhBNFduaWhEN1NUbnVOdU5SX2Z1TzBUYktNQzhtempvNDNYZ3huWE9zS1psRFV2R0lSejFqTTlaeXBIYjdSaVNnMHhOb3N5VS00cVN6X3VJdw?oc=5",
+   "source": "press24(프레스24)",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, 우대조건 직접 고르는 ‘우리 FIT 적금’ 출시…최고 연 8% - 더퍼블릭",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWnplRmZJRmM4X09vemdlOHE5cVFZZzdlQ0o5RlJDSXRaaGtwa0RYanFiYU51djZCb1NRVGlXaGw2MjdJM1pmWVROQjZ0SmREZ3NJdTd2TVFNOW1SNDBHd1I4Y1R5aFdqSWkyLTh6c9IBb0FVX3lxTE1nWnplRmZJRmM4X09vemdlOHE5cVFZZzdlQ0o5RlJDSXRaaGtwa0RYanFiYU51djZCb1NRVGlXaGw2MjdJM1pmWVROQjZ0SmREZ3NJdTd2TVFNOW1SNDBHd1I4Y1R5aFdqSWkyLTh6cw?oc=5",
+   "source": "더퍼블릭",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, 우대조건 직접 고르는 적금 출시…최고 연 8% - 한스경제",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SQlljQ0JmeVJxZDRDWFdXUU9JbXpyT3Y3QzMxR0M4NDlDblVBZXlUcDlZLUdlQVB0R2w2REtwMlNoYXZSQlVPVGZySHdJdkFseXpNODJ6WGwzVDMtcUs5TFhnVk1jS0VmODgyb2o0NNIBb0FVX3lxTE1SQlljQ0JmeVJxZDRDWFdXUU9JbXpyT3Y3QzMxR0M4NDlDblVBZXlUcDlZLUdlQVB0R2w2REtwMlNoYXZSQlVPVGZySHdJdkFseXpNODJ6WGwzVDMtcUs5TFhnVk1jS0VmODgyb2o0NA?oc=5",
+   "source": "한스경제",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "우리은행, ‘우대조건 골라 담는 적금’ 출시…최고 연 8% - BI KOREA",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KWDFQeFk4ZE4tNnp3TUlJT1hlazREQlVwTjVJVGM0ZVZFdjVxS0s3TTM4NlhlVkRfY3pvYjRqLUpIRjNxR3d2Uk5oZW05Mk9obVBXOVhId1FCeWxtMmxZaFVWaHpJSlE?oc=5",
    "source": "BI KOREA",
    "date": "2026-12-02"
@@ -4657,58 +4699,9 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43SVNNcFVqY1Z5UXZKelhpdzNCVkpSU3U0cEtoRXZFemVfcHVGZTg2U2NSb0R4VU5YbHRhOFplWG9LekFEY1JhbS1YM0RmcVlPc1AzOGRiMkdvZWtoWS1FN2w1SzNTZGhT?oc=5",
    "source": "TradingView",
    "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 우대조건 직접 선택하는 '우리 FIT 적금' 출시…최고 연 8% - 알파경제",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wUEVCRUZxM2Y5UDYxbDhHMFdMRnZ2NmR4cDhOelJ2UVB0UEF3ZHVnbGtIU1htamZvREU5NFBUVnEyWVZCWVkycktESVh0MHBWWHBWa2ZVdy1PbHZPTkpoTVJpemdJQmFpZG9hdGNR?oc=5",
-   "source": "알파경제",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 우대조건 직접 고르는 적금 출시…최고 연 8% - 한스경제",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuTlE1Sk53dUZHMUh4ZEhPaWZ0d251RkczOVVkNWM5QklSZXRicGJ0WmUzQjlLTHlfZnI0dWlpeGFsT1JrcTZwLXhIOVhhaUZXMTFDa2Fzb25IMmlseVdOa2E3bFNhdXpXNFZF0gFvQVVfeXFMTVJCWWNDQmZ5UnFkNENYV1dRT0ltenJPdjdDMzFHQzg0OUNuVUFleVRwOVktR2VBUHRHbDZES3AyU2hhdlJCVU9UZnJId0l2QWx5ek04MnpYbDNUMy1xSzlMWGdWTWNLRWY4ODJvajQ0?oc=5",
-   "source": "한스경제",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 최고 연 8% ‘우리 FIT 적금’ 출시 - 디지털데일리",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tVGRCRVRKUzY3Zm9hS3V4bXFMZVVTN2xKd0RUZzc5WjREOXVRUGlQU1pZcmZnSi1MR0ZZWTZINWhua0ZoZGVBTkoxLXVUQ2loWUFGXzZiN2FoMmtra1NINTVZXzF0TXM?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "케이뱅크, 외국인 금융서비스 출시…예·적금부터 사업자통장까지 - 팍스경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtY3RGYml3MWFWU1dUY3ZMOUh3OG4tTlZ1MHJmeTk4c25ocXhYSkFwVF93NTg2eGNXbEI3YVZnUU5EaHBxQnplN2lfMGp3Z0FhTEtLYnFZYjdlaGVsdXhiT1VsVmFjUUFq?oc=5",
-   "source": "팍스경제TV",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 우대조건 하나 고르는 적금 출시…최고 연 8% - 국제뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFY1l5Q2gxX0JRbFFfazlobHVpQklQWXFuRndyUjhLbUd6NDZqWjJIamxqZG1oWmRxVzhoVDdQRm9velIzVERidExNbmlWYVBYN1RBOWdJajcwc2IxV1gzd2hzZEtjdUE1eTExS1B3?oc=5",
-   "source": "국제뉴스",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 우대조건 골라 담는 적금 출시...최고 연 8% - 딜라이트닷넷",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SRUpSckZmVlR2dGVfd2JBRmlNM1pvak82NzhUakVyRFgwVFlNQWJmZEJ2M2lEYUZtNTNJY2phVXdGTGp0Tl80R0Z3X2VZMVN4cEpmcGxldW5VM2NpOWJOTG52cVFSNDRLVEowdGZn0gFyQVVfeXFMTjhiUGI0ajZ2X3IwamJwWDF4R3h1TC01SzdWVjlaTE5LWHkyMXBKQVRYbDQxQTNzTzFtRl9GZUVjRFkwbGJRbGpIVjV4eXhKd3hKWDh6THdMd3YtRklhSEpDenZtUy1tb3lNbWVLRGRuWVdn?oc=5",
-   "source": "딜라이트닷넷",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "우리은행, 첫 거래 우대에 맞춤 금리 더한 최고 연 8% 적금 출시 - 소셜밸류",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YeENNT1pwYnlzRDFDV0tRQUYyZEh3aW05eF9WS0toTDNkVFJfME5IbXp6anFSd2QtOEJpaW5XRnZickpaN25MTXlfaHFqc1lDX0xJdjFVRWVTLXhOMEJadF81WdIBbEFVX3lxTE9fbDlHNlRRRnN1X201VURoRnFKZnJBc19SWjF5NGVULTZpc0RCYzI3d25LQWtMS190eXQxYzE5YjlXRUtVNWdXN1BTS1p6ZHF1SXFzQVJlNU5qM082VEJVUmdmWnpkZ0hNYlczRQ?oc=5",
-   "source": "소셜밸류",
-   "date": "2026-12-01"
   }
  ],
  "news_seen": [
-  "9435ae65df2f42cd",
-  "b564550f0e599ca8",
-  "afbcbc766cecbb66",
-  "70c6e25c0c791e3f",
-  "222547565af6e6f5",
-  "db3ac527ff5bae9c",
-  "c0ac3965abc3a977",
   "c0d79933aa4dc728",
   "b122da82a2bb869a",
   "42fead0e3ae3a8b7",
@@ -5501,7 +5494,14 @@
   "55a0f00c094f6af7",
   "190ba6eab55a452a",
   "2bde41c986d91317",
-  "fdc211ec2dc5d32c"
+  "fdc211ec2dc5d32c",
+  "7c9a18b7722db2eb",
+  "5492a10fff343394",
+  "2afcca9310f9ec41",
+  "fb1552a1ad7b781a",
+  "76ddc97fd334008e",
+  "3347c3bac08f2853",
+  "ba75f749b3703428"
  ],
  "news_seeded": true,
  "news_products": [
@@ -5511,7 +5511,7 @@
    "norm": "골라담는적금",
    "rate": 8.0,
    "first_news": "2026-12-01",
-   "count": 24,
+   "count": 29,
    "articles": [
     {
      "title": "우대조건 하나만 맞아도 8% 이자…우리銀, ‘골라담는 적금’ 출시 - 재외동포신문",
@@ -5546,7 +5546,7 @@
    "norm": "우리FIT적금",
    "rate": 8.0,
    "first_news": "2026-12-01",
-   "count": 24,
+   "count": 26,
    "articles": [
     {
      "title": "우리은행, 고객 맞춤형 금리 혜택 '우리 FIT 적금' 출시 - 진일보 | 전남일보",
