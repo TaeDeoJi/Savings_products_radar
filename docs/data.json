@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 13:11",
+ "updated_at": "2026-12-09 01:29",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2994,15 +2994,15 @@
      "save_trm": 24,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.03,
-     "intr_rate2": 3.23
+     "intr_rate": 3.05,
+     "intr_rate2": 3.25
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.82,
-     "intr_rate2": 3.02
+     "intr_rate": 2.83,
+     "intr_rate2": 3.03
     }
    ],
    "best_rate": 3.53,
@@ -3030,15 +3030,15 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.56,
-     "intr_rate2": 2.66
+     "intr_rate": 2.55,
+     "intr_rate2": 2.65
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.97,
-     "intr_rate2": 3.07
+     "intr_rate": 2.98,
+     "intr_rate2": 3.08
     },
     {
      "save_trm": 6,
@@ -3058,15 +3058,15 @@
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.93,
-     "intr_rate2": 3.13
+     "intr_rate": 2.95,
+     "intr_rate2": 3.15
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.72,
-     "intr_rate2": 2.92
+     "intr_rate": 2.73,
+     "intr_rate2": 2.93
     }
    ],
    "best_rate": 3.43,
@@ -3301,19 +3301,19 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.85,
-     "intr_rate2": 3.85
+     "intr_rate": 3.9,
+     "intr_rate2": 3.9
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.98,
-     "intr_rate2": 3.98
+     "intr_rate": 4.03,
+     "intr_rate2": 4.03
     }
    ],
-   "best_rate": 3.98,
-   "best_base_rate": 3.98,
+   "best_rate": 4.03,
+   "best_base_rate": 4.03,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%B6%81%EC%9D%80%ED%96%89%20JB%20%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8%EC%98%88%EA%B8%88%ED%86%B5%EC%9E%A5%0A%28%EB%A7%8C%EA%B8%B0%EC%9D%BC%EC%8B%9C%EC%A7%80%EA%B8%89%EC%8B%9D%29",
    "first_seen": "2026-07-31",
@@ -3337,12 +3337,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.5,
-     "intr_rate2": 4.1
+     "intr_rate": 3.6,
+     "intr_rate2": 4.2
     }
    ],
-   "best_rate": 4.1,
-   "best_base_rate": 3.5,
+   "best_rate": 4.2,
+   "best_base_rate": 3.6,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%B6%81%EC%9D%80%ED%96%89%20JB%20123%20%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%0A%20%28%EB%A7%8C%EA%B8%B0%EC%9D%BC%EC%8B%9C%EC%A7%80%EA%B8%89%EC%8B%9D%29",
    "first_seen": "2026-07-31",
@@ -3416,8 +3416,8 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.3,
-     "intr_rate2": 2.3
+     "intr_rate": 3.0,
+     "intr_rate2": 3.0
     },
     {
      "save_trm": 3,
@@ -3430,26 +3430,26 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.85,
-     "intr_rate2": 3.85
+     "intr_rate": 3.9,
+     "intr_rate2": 3.9
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.98,
-     "intr_rate2": 3.98
+     "intr_rate": 4.03,
+     "intr_rate2": 4.03
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.98,
-     "intr_rate2": 3.98
+     "intr_rate": 4.0,
+     "intr_rate2": 4.0
     }
    ],
-   "best_rate": 3.98,
-   "best_base_rate": 3.98,
+   "best_rate": 4.03,
+   "best_base_rate": 4.03,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%B6%81%EC%9D%80%ED%96%89%20JB%20%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8%28%EC%9E%90%EC%9C%A0%EB%A7%8C%EA%B8%B0%29%20%EC%98%88%EA%B8%88",
    "first_seen": "2026-09-18",
@@ -3659,33 +3659,33 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.64,
-     "intr_rate2": 3.64
+     "intr_rate": 3.63,
+     "intr_rate2": 3.63
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.55,
-     "intr_rate2": 3.55
+     "intr_rate": 3.54,
+     "intr_rate2": 3.54
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.33,
-     "intr_rate2": 3.33
+     "intr_rate": 3.32,
+     "intr_rate2": 3.32
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.23,
-     "intr_rate2": 3.23
+     "intr_rate": 3.19,
+     "intr_rate2": 3.19
     }
    ],
-   "best_rate": 3.64,
-   "best_base_rate": 3.64,
+   "best_rate": 3.63,
+   "best_base_rate": 3.63,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EB%8D%94%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%8B%A4%EC%84%B8%EA%B8%88%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -3723,8 +3723,8 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.64,
-     "intr_rate2": 3.64
+     "intr_rate": 3.63,
+     "intr_rate2": 3.63
     },
     {
      "save_trm": 12,
@@ -3734,8 +3734,8 @@
      "intr_rate2": 3.58
     }
    ],
-   "best_rate": 3.64,
-   "best_base_rate": 3.64,
+   "best_rate": 3.63,
+   "best_base_rate": 3.63,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -4284,70 +4284,6 @@
    "is_baseline": false
   },
   {
-   "key": "0014674|01013000110000000001",
-   "prdt_type": "예금",
-   "bank": "주식회사 케이뱅크",
-   "name": "코드K 정기예금",
-   "dcls_month": "202611",
-   "join_way": "스마트폰",
-   "join_member": "만 17세 이상 실명의 개인 및 개인사업자",
-   "join_deny": "1",
-   "spcl_cnd": "우대조건 없음",
-   "mtrt_int": "만기 후 \n- 1개월 이내 : 만기시점 기본금리 X 50%\n- 1개월 초과~6개월 이내 : 만기시점 기본금리 X 30%\n- 6개월 초과 : 연 0.20%",
-   "max_limit": null,
-   "etc_note": "가입금액 : 1백만원 이상\n가입기간 : 1개월~36개월",
-   "options": [
-    {
-     "save_trm": 1,
-     "intr_rate_type_nm": "단리",
-     "rsrv_type_nm": "",
-     "intr_rate": 2.9,
-     "intr_rate2": 2.9
-    },
-    {
-     "save_trm": 3,
-     "intr_rate_type_nm": "단리",
-     "rsrv_type_nm": "",
-     "intr_rate": 3.3,
-     "intr_rate2": 3.3
-    },
-    {
-     "save_trm": 6,
-     "intr_rate_type_nm": "단리",
-     "rsrv_type_nm": "",
-     "intr_rate": 3.4,
-     "intr_rate2": 3.4
-    },
-    {
-     "save_trm": 12,
-     "intr_rate_type_nm": "단리",
-     "rsrv_type_nm": "",
-     "intr_rate": 3.61,
-     "intr_rate2": 3.61
-    },
-    {
-     "save_trm": 24,
-     "intr_rate_type_nm": "단리",
-     "rsrv_type_nm": "",
-     "intr_rate": 3.1,
-     "intr_rate2": 3.1
-    },
-    {
-     "save_trm": 36,
-     "intr_rate_type_nm": "단리",
-     "rsrv_type_nm": "",
-     "intr_rate": 3.15,
-     "intr_rate2": 3.15
-    }
-   ],
-   "best_rate": 3.61,
-   "best_base_rate": 3.61,
-   "best_term": 12,
-   "naver_url": "https://search.naver.com/search.naver?query=%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC%20%EC%BD%94%EB%93%9CK%20%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
-   "first_seen": "2026-07-31",
-   "is_baseline": true
-  },
-  {
    "key": "0014807|10120114300011",
    "prdt_type": "예금",
    "bank": "수협은행",
@@ -4629,90 +4565,79 @@
  ],
  "news": [
   {
+   "title": "기업은행, 최고 연 13.75% 적금 출시 - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pdlpHRmQ0RkhGanZ1a3BuSTRhZzZrNWNtY29KZWVjVElkZEpDY0N2dHRBYUo1dmdFS2lYY2xSQlNHTzNMTkppSjRZbVZBa1hzQW5ZMnQtd0dPSDBFemNLVQ?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "전기 사용량 줄이면 최고 연 8%…iM뱅크, ‘e에너지 적금’ 출시 - 이코노미스트",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BVTQwV1Z0aXFyVmt4aEw0YkRhMW9OcTlaWEl5N0R2dkc4YS1Rel9NcWZiVjdDbTJGNXdaempRelZ4cFRRekZKM1Y5WnFxeHBrOXF0bWx6cnE4bEN4SElyUDh3?oc=5",
+   "source": "이코노미스트",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "IBK기업은행, 크리스마스 이벤트 적금 출시…최고 연 13.75% - 펜앤마이크",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OREVRRmVCTFM5Y1lwVWtDcFdFWWh4UVkteUtYcGJ1eEhaam1VYW1ObWV5MWhzOXhnR25HczcwWFJfQnZxTUV2dGVGTGc2RGdkWUxHclkwOVJXZl9wa195Rmk4Q2x0MUdlQ0NZ0gFvQVVfeXFMTTF4b1JQRmpiSmtHemxLeDNBNjIxb2pGcnN2aUVuNHpiS25oWEdnVklhOWRKa0Nwb09YSktmbUdaWEEwcWYwZjZmVmlKUmFLSU12aEhtX1NqYUpITzhydVg5emF1Z3JIVzVham1mb29n?oc=5",
+   "source": "펜앤마이크",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "홍성군자원봉사센터·홍주신협 우대금리 적금 출시 - 충남내포뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlX3MtWUNCWVRSOTcwWF9IN2Y4VTdZci02VTFZUmUxLXFabTIwdVBLWGlCV0ZISFVCUkl5T1d2VS1SMU1iMG9ERlBxbWZSR1phSGlrQUVMTEtRX0RKZnh0U2pEOFlhNHZqZUpEdzFR?oc=5",
+   "source": "충남내포뉴스",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FZXJSQnY4RkxkckhEYl9tUTFTRUNFS2M5S3dzYmtEeXV3dG42OWZxaUgwNmExTy1HYkVuTXBSSEcwYVBnSTRyMTRzNVV4bnptOXdxZkk5MmstcmlUSUpWUlJqWk5DYTFvR25ZeGF3dFpxdVlpTzFj0gF3QVVfeXFMTkVlclJCdjhGTGRySERiX21RMVNFQ0VLYzlLd3Nia0R5dXd0bjY5ZnFpSDA2YTFPLUdiRW5NcFJIRzBhUGdJNHIxNHM1VXhuem05d3FmSTkyay1yaVRJSlZSUmpaTkNhMW9Hbll4YXd0WnF1WWlPMWM?oc=5",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "IBK기업은행, 연말 적금 이벤트 진행...은행권, 특판상품 '각축' - 초이스경제",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43aFRnc1lUbnNrVDh5aE93R3lIOWJVVllDMGlENklIdE1wczRPSHFhbWtjWGRnUGlKVE9tenZUeGJnd1p4d2M4ZWtJVUEwQnRlbUxHMWF6Vl9kVEFDaGRVRTVqSGhyWEJ0MzgzS0dOejLSAXNBVV95cUxQQmsxdGdPVmZIZ0J6c0d5NEwwQWQtWnZHaVRrdWpwaTB0dlRXNkFwR2VBV0NLX2IyUHNRbVcwU0VOSVRWRnNOem9aQlU3ejRvZlU1Mmg3YWFQbWU5OVl1bHVCNkk5N0h3Ty1TVk8wTzVxN1M4?oc=5",
+   "source": "초이스경제",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "IBK기업銀, 최고 연 13.75% D-day 적금 특판…1만좌 한정 - 메가경제",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aTXd4R3ZyOElENWgtckVKU0w5RzJyMEhHd2RVeFlQS015OGlGRWZFRkVfTFBfbWpIdllIS2FSVGwwWnBfRzJSMHZNZzN3RnZVUUlhVlB1V2ltSTF0ejRoanhhOUZDVmZ6YWpmQkRzY0gyZTJn0gFyQVVfeXFMTnRxX2xxMXRSMmN3SVdiLThWQ0pqbkpnX2lkZjJ1QmhKSnZkckZ1LUM0bEVLVzgyTG11aC1jM3FVaDVjdG0wYy1Cd3F4VVVibjlHQ3hqSzdVRUJBRXJNYjZnTnQxRml6aG9TQUZRcHZjSXh3?oc=5",
+   "source": "메가경제",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "IBK기업은행, 연말 적금 이벤트 진행...은행권, 특판상품 '각축' - 초이스경제",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCazF0Z09WZkhnQnpzR3k0TDBBZC1adkdpVGt1anBpMHR2VFc2QXBHZUFXQ0tfYjJQc1FtVzBTRU5JVFZGc056b1pCVTd6NG9mVTUyaDdhYVBtZTk5WXVsdUI2STk3SHdPLVNWTzBPNXE3UzjSAXNBVV95cUxQQmsxdGdPVmZIZ0J6c0d5NEwwQWQtWnZHaVRrdWpwaTB0dlRXNkFwR2VBV0NLX2IyUHNRbVcwU0VOSVRWRnNOem9aQlU3ejRvZlU1Mmg3YWFQbWU5OVl1bHVCNkk5N0h3Ty1TVk8wTzVxN1M4?oc=5",
+   "source": "초이스경제",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "“20일간 출석체크하면 연 12.25%, 최고 13.75%까지”…IBK기업은행, 크리스마스 특판 적금 이벤트 - 더게이트",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpS2lsM3Z5T3MyVEJRVGRNSldxSFdINXhCdERZc1lOZUNWYm9TWHN5Snh4c0t3RjNURTIxNmpTbktKYkpLM19uZjFkbndoUkRrRFdCTnVpckE2dTMyVDFNMTRrUllqSE5tOGfSAWxBVV95cUxNajZVU0tYbnZNZ1FId3I4Z2dfazFObDFpb1BmTktEMi1NWEFUYmVVQ2NuZHMxeGVQVThsTXVzdVgyNWZRZ2dtc2ZPS0VsX2VxRy04Njd3dk5TZTRlamR0WThFWi1lRUlpWkM0TDE?oc=5",
+   "source": "더게이트",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 뉴스인사이드",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KQzNxcmZ6Z1NHZ3gzak1fOXRMSmpBTGp2bHFZdHl3M2NtTkJWVG1mMmE1aFcxdkliRGd1dk04VlpENmdmM05jUnFQVHdQRVZ1OUQ0SHhTVElNN0RMTVFUQ1ZxdFQyWkN4VkE2cG5B?oc=5",
+   "source": "뉴스인사이드",
+   "date": "2026-12-08"
+  },
+  {
+   "title": "iM뱅크, 전기 절약 실적 연동 e에너지 적금 출시 - 데일리바이트",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVF90LV8zNmRRMmpmdzZ3eDVnNlRCdkZIdnEzNF9GZ0NZZUYtQ3BjSWZLaXcxMlN4ZnRCNkZWOF9NWk5LS09pNnREZWMzY1JUMksxOW5lcE9QdTJROE9uRDVzMmVsZVhzYnN2aE1aeDh6MkZiMl9nSmZ5OFFuSnpEa3lPNVVTUQ?oc=5",
+   "source": "데일리바이트",
+   "date": "2026-12-07"
+  },
+  {
    "title": "iM뱅크, 친환경 ‘e에너지적금’ 출시...23일 마감 - 이투데이",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tZUZlMWFGa1huNTRnUEtsTHVYcFRjOHJmWEZaQWtSblk1YjVyQWhiend4MzBDLW5VS0pOU0lheFlPRHBieGpHUkpjRUc4a2EzUHE3Mg?oc=5",
    "source": "이투데이",
    "date": "2026-12-08"
-  },
-  {
-   "title": "iM뱅크, 전기 절약 우대 'e에너지 적금' 출시…최고 연 8% - BBS불교방송",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EdnlhU0p0cG1kYUNUaVdUOElvdm9IX085elNRUjg4T0VUVzd3bzc2TG96WDJxNVNCSEFLZ0ZHQTNrWGtHWVlqemY2Y0d0RExOMlVjYnYtQ0xxcUtKQzJsNXUtWGI4ZkQwZDY4?oc=5",
-   "source": "BBS불교방송",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "BNK부산은행, ‘BNK 썸 농구단 우승기원적금’ 출시 - 현대해양",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EaUhZb2hXRzJHNXlnejNWbl9iR05WcU4wR0FBVDZTTlAxLU5yaGgzYmt3XzJUUUhSVENOem9DZ0lXZHRSOTZJSnNnZHZRYTByWGVMZWlMTjJVYklveU1KeDdpblhYX2c?oc=5",
-   "source": "현대해양",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "자원봉사센터·홍주신협, 봉사자 위한 적금 출시 - 홍성신문",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wWms4ZmNibDlGUDBUa2dPQzRpckx0a0VYeEdmQlhleUZGMHdsZzJfLWJDSnZ5UDlaYWZ6bWlqX1Z1REpTemRabDV3WVNYb0RvWjJLSk5rR0NuNG5fb0xzUVFrNkVGcXhHNVczNUI1YXQyaFdY?oc=5",
-   "source": "홍성신문",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "iM뱅크, 전기 절감 연동 적금 출시…최고 연 8% - 비건뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUmVlMVJ5V1RId3NlOXFyazh5djJzSm5GQU94d2k1RUtIc0ZMMXFEbzVFUEVXbWtZT2pQQTZIOTJESWd5UnFUY0ZjVGMzd3FZTGwzbnNmcDdQWnozemxJd0IzRmRWUQ?oc=5",
-   "source": "비건뉴스",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "IBK기업은행, 'IBK D-day 적금' 특판…출석체크 시 연 12.25% 금리 제공 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nb1RjUUttRGpSZEo0Q3ViWDk0clp3ZmhJZ0wtLXp0amxzQ3FxSmR2UW5PWU9qNjBwV241SVpyZjUzZE9rVWdUVkdhOUE3ZGlhMnZOYm5lTjhZOHFZ?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-08"
-  },
-  {
-   "title": "iM뱅크, 에너지 절감 실적 따라 최고 연 8% 금리 제공하는 ‘e에너지 적금’ 출시 - 브레이크뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wTDlXbnZOckstTlJneUNPdVhKZUZsRGk4RllTTFJUa1dDc1BIcGJVaUVYMmZnNEVHR3puRkRCV3paUQ?oc=5",
-   "source": "브레이크뉴스",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "iM뱅크, 최고 연 8% ‘e에너지 적금’ 출시 - 경북신문",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tLXJhVXhMLUg1am1BOXdmdnVyRjVibGNJRVFsSEN0Q2dIeE5YX2hTLXpEdVlPQXQ2QXNHcUZFcWpkT2FDN3laaExNdkN6bUVTZEhGNk94LXc?oc=5",
-   "source": "경북신문",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "전기 아끼면 최고 연 8% 금리…iM뱅크 ‘e에너지 적금’ 출시 - 경북매일",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWkRLbHpibTZVV2FCWTh2eVF3R29EdzZSUXl4MUdRb3RZd1BiQUVtOC1lTkZMajhHcXlSejFsZTBtUm1iV3VyTkZrOVpMdl9tRWd0dWdHU19fdw?oc=5",
-   "source": "경북매일",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "iM뱅크 ‘e에너지 적금’ 출시…전기 5% 초과 절감 땐 최고 연 8% - 경북일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HQzZZb18zUl84d2s4SnFFdWlPSHl0b1Bnc2F6LWlIdHRxeWI2RjZhRjNzNXNnM1RUNHRVYnI2VDNGak52a0NPVzhlamp5QW0tQ1B2QmVObXVkT0lRemJmYmJ5WU12dklVLXZrZm1XSQ?oc=5",
-   "source": "경북일보",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "iM뱅크 ‘e에너지 적금’ 출시 - 대구신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzcU9acFRTbDhRQk92eFV3dnhjblExcTJxQ1NLbURDcjYtUHc2aGRmYmxkY2xyeDVVc2E1cE80VTNZNFV5OUhEZGRHRVByUzBRU0xWZXFWUEdmd0U2b0JTcHR4ZGNDd0FkQ1NB?oc=5",
-   "source": "대구신문",
-   "date": "2026-12-07"
-  },
-  {
-   "title": "아이엠뱅크, 최고 연 8% 금리 'e에너지 적금' 출시 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWV1JVaTN0cW1VNHVvNktuZElFVWpaUnQxc0JXUkdNWmRVazNidENOTENrNjc4SzRtM2FjWTI0WkJfYnZxTDhMNVJRU2h3OFhSWkowRS1XX3FRVm1m?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-07"
   }
  ],
  "news_seen": [
-  "9dd8b557340684db",
-  "aebb15ec3e09b86c",
-  "77e64ebbc0eb6112",
-  "ed68b014fd78ecea",
-  "7f9631a5df8aa98c",
-  "3d5f08ff64c95c15",
-  "291abb68dfe71f62",
-  "134bfdb937e75706",
-  "6ed0ced39d64b975",
-  "7cfae156e6b66772",
-  "16e9f149ee8b4916",
   "7b2d165d96291bea",
   "53aefb8fd5d6a845",
   "76ce5e8ce22c89bc",
@@ -5501,7 +5426,18 @@
   "7c38497bcd026ce6",
   "e9c67fa7611602f7",
   "b3d5a2f60f03cf40",
-  "29a34cf1270d9b4e"
+  "29a34cf1270d9b4e",
+  "a315505418208e58",
+  "aa7ae7643bd551b2",
+  "45072e87172929e9",
+  "3a1dba4a21552907",
+  "221dfd15374ad710",
+  "75e7b6a148beab43",
+  "0da38f9ac3e8c858",
+  "9155bd2a934e74d1",
+  "e86bfc4ecb5201e5",
+  "815874407e02cc84",
+  "bca57969448c32c3"
  ],
  "news_seeded": true,
  "news_products": [
@@ -5511,16 +5447,45 @@
    "norm": "IBKD-day적금",
    "rate": 12.25,
    "first_news": "2026-12-08",
-   "count": 1,
+   "count": 2,
    "articles": [
     {
      "title": "IBK기업은행, 'IBK D-day 적금' 특판…출석체크 시 연 12.25% 금리 제공 - 뉴스핌",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nb1RjUUttRGpSZEo0Q3ViWDk0clp3ZmhJZ0wtLXp0amxzQ3FxSmR2UW5PWU9qNjBwV241SVpyZjUzZE9rVWdUVkdhOUE3ZGlhMnZOYm5lTjhZOHFZ?oc=5",
      "source": "뉴스핌",
      "date": "2026-12-08"
+    },
+    {
+     "title": "“20일간 출석체크하면 연 12.25%, 최고 13.75%까지”…IBK기업은행, 크리스마스 특판 적금 이벤트 - 더게이트",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpS2lsM3Z5T3MyVEJRVGRNSldxSFdINXhCdERZc1lOZUNWYm9TWHN5Snh4c0t3RjNURTIxNmpTbktKYkpLM19uZjFkbndoUkRrRFdCTnVpckE2dTMyVDFNMTRrUllqSE5tOGfSAWxBVV95cUxNajZVU0tYbnZNZ1FId3I4Z2dfazFObDFpb1BmTktEMi1NWEFUYmVVQ2NuZHMxeGVQVThsTXVzdVgyNWZRZ2dtc2ZPS0VsX2VxRy04Njd3dk5TZTRlamR0WThFWi1lRUlpWkM0TDE?oc=5",
+     "source": "더게이트",
+     "date": "2026-12-08"
     }
    ],
    "in_disclosure": true
+  },
+  {
+   "bank": "IBK기업은행",
+   "name": "IBK 디데이 적금",
+   "norm": "IBK디데이적금",
+   "rate": 13.75,
+   "first_news": "2026-12-08",
+   "count": 2,
+   "articles": [
+    {
+     "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FZXJSQnY4RkxkckhEYl9tUTFTRUNFS2M5S3dzYmtEeXV3dG42OWZxaUgwNmExTy1HYkVuTXBSSEcwYVBnSTRyMTRzNVV4bnptOXdxZkk5MmstcmlUSUpWUlJqWk5DYTFvR25ZeGF3dFpxdVlpTzFj0gF3QVVfeXFMTkVlclJCdjhGTGRySERiX21RMVNFQ0VLYzlLd3Nia0R5dXd0bjY5ZnFpSDA2YTFPLUdiRW5NcFJIRzBhUGdJNHIxNHM1VXhuem05d3FmSTkyay1yaVRJSlZSUmpaTkNhMW9Hbll4YXd0WnF1WWlPMWM?oc=5",
+     "source": "핀포인트뉴스",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "IBK기업은행 'IBK 디데이 적금' 출시...최고 연 13.75% - 뉴스인사이드",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KQzNxcmZ6Z1NHZ3gzak1fOXRMSmpBTGp2bHFZdHl3M2NtTkJWVG1mMmE1aFcxdkliRGd1dk04VlpENmdmM05jUnFQVHdQRVZ1OUQ0SHhTVElNN0RMTVFUQ1ZxdFQyWkN4VkE2cG5B?oc=5",
+     "source": "뉴스인사이드",
+     "date": "2026-12-08"
+    }
+   ],
+   "in_disclosure": false
   },
   {
    "bank": "iM뱅크",
@@ -5528,7 +5493,7 @@
    "norm": "e에너지적금",
    "rate": 8.0,
    "first_news": "2026-12-07",
-   "count": 17,
+   "count": 18,
    "articles": [
     {
      "title": "iM뱅크, 친환경 특화 'e에너지 적금' 출시…최고 연 8.0% - 매일경제 마켓",
@@ -6049,41 +6014,6 @@
     }
    ],
    "in_disclosure": false
-  },
-  {
-   "bank": "카카오뱅크",
-   "name": "AI 목표적금",
-   "norm": "AI목표적금",
-   "rate": 5.0,
-   "first_news": "2026-10-13",
-   "count": 63,
-   "articles": [
-    {
-     "title": "카카오뱅크, ‘AI 목표적금’ 출시…저축 상황 따라 맞춤형 조언 - 팍스경제TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQUJ0Tk1WckZkb0VScy1YMWs5SUZaZHJSeHotS2dLa0tJd2owWWZrQ1pacUR3M0FDcEthLWczeW13TlN1X09IeEJMbEJfUEJYMTJNTVpCZHVGejlRbWMzdGN0ZlZfZzQ?oc=5",
-     "source": "팍스경제TV",
-     "date": "2026-10-13"
-    },
-    {
-     "title": "카카오뱅크, 최고 연 5% 금리 ‘AI 목표적금’ 출시 - 동아일보",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYUHp4elFKUWdmTk1GSzBmd2lsZHl5N1FkRHlOTHkzU1JtQ085RjVhY2MwNWR4X1NZX0dWMElnRXpIcFdZbDdUd3VXN24tTzVlT2x4RXF5ZFVlUVN3YWhLc05yNjlqSjBRdWdCbm5TTi1wN2pGUUHSAWZBVV95cUxNNnFaNjh1emhCeGNkYmhEU3NtZEY4bEpNaUhaTHlwWXVkaWFQd0syRWo5a3UxQ3ZqNHRWS1oxTTFZRG81M09QUmN5SFhDUlZudmJOQUtfbWVPLU4tM2phSUtVcnpRaHc?oc=5",
-     "source": "동아일보",
-     "date": "2026-10-13"
-    },
-    {
-     "title": "카카오뱅크, AI가 목표 달성 조언하는 적금 출시…최대 5% 금리 - 연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56U2wxbTV1d0tUVWdfUVNqZlpOenMtclNiSFc0Vm45Zm1ZX2FxOEN0X0V5ZG9oTVFDVlY3a0cwNU5HeTNiVUZzOUVteVBNY1FXWXluRW0wbm9PdDTSAWBBVV95cUxNX0xrZ2JrejhqZzd6LXM2eWJncEpZbWdOZk9OYkVBaUJudU41VnFLcUZfZGwxMC1JSDJIOUFlVmJvRVB5MGgwaUZlNk53aHozektyb2RnYWxadjZxcVZOZno?oc=5",
-     "source": "연합뉴스",
-     "date": "2026-10-13"
-    },
-    {
-     "title": "카카오뱅크 'AI 목표적금' 출시…AI가 저축 도와 - 중소기업신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtNXJicG01SF9mZG5zUTlWSER3RGxzdTcyVmVTUExPdWZCRDI4S1hVU3lUWmV3UXk3MW5CTS1qNFBHRWgzWUY5OWdNX0J6YzczTVdBWHVkS3F6VjBZX3V1dGVEampxR3ZiYTU2TQ?oc=5",
-     "source": "중소기업신문",
-     "date": "2026-10-13"
-    }
-   ],
-   "in_disclosure": true
   }
  ]
 }
