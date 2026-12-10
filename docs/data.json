@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 01:18",
+ "updated_at": "2026-12-11 08:55",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -2987,26 +2987,26 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.32,
-     "intr_rate2": 3.52
+     "intr_rate": 3.3,
+     "intr_rate2": 3.5
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.04,
-     "intr_rate2": 3.24
+     "intr_rate": 3.02,
+     "intr_rate2": 3.22
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.82,
-     "intr_rate2": 3.02
+     "intr_rate": 2.8,
+     "intr_rate2": 3.0
     }
    ],
-   "best_rate": 3.52,
-   "best_base_rate": 3.32,
+   "best_rate": 3.5,
+   "best_base_rate": 3.3,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EB%AF%B8%EC%A6%88%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3030,8 +3030,8 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.56,
-     "intr_rate2": 2.66
+     "intr_rate": 2.55,
+     "intr_rate2": 2.65
     },
     {
      "save_trm": 3,
@@ -3044,33 +3044,33 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.25,
-     "intr_rate2": 3.35
+     "intr_rate": 3.23,
+     "intr_rate2": 3.33
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.22,
-     "intr_rate2": 3.42
+     "intr_rate": 3.2,
+     "intr_rate2": 3.4
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.94,
-     "intr_rate2": 3.14
+     "intr_rate": 2.92,
+     "intr_rate2": 3.12
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.72,
-     "intr_rate2": 2.92
+     "intr_rate": 2.7,
+     "intr_rate2": 2.9
     }
    ],
-   "best_rate": 3.42,
-   "best_base_rate": 3.22,
+   "best_rate": 3.4,
+   "best_base_rate": 3.2,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%AA%A8%EC%95%84Dream%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3094,12 +3094,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.22,
-     "intr_rate2": 3.72
+     "intr_rate": 3.2,
+     "intr_rate2": 3.7
     }
    ],
-   "best_rate": 3.72,
-   "best_base_rate": 3.22,
+   "best_rate": 3.7,
+   "best_base_rate": 3.2,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EA%B5%BF%EC%8A%A4%ED%83%80%ED%8A%B8%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3659,33 +3659,33 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.63,
-     "intr_rate2": 3.63
+     "intr_rate": 3.62,
+     "intr_rate2": 3.62
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.53,
-     "intr_rate2": 3.53
+     "intr_rate": 3.52,
+     "intr_rate2": 3.52
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.3,
-     "intr_rate2": 3.3
+     "intr_rate": 3.28,
+     "intr_rate2": 3.28
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.18,
-     "intr_rate2": 3.18
+     "intr_rate": 3.12,
+     "intr_rate2": 3.12
     }
    ],
-   "best_rate": 3.63,
-   "best_base_rate": 3.63,
+   "best_rate": 3.62,
+   "best_base_rate": 3.62,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EB%8D%94%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%8B%A4%EC%84%B8%EA%B8%88%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -3709,15 +3709,15 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.93,
-     "intr_rate2": 2.93
+     "intr_rate": 2.99,
+     "intr_rate2": 2.99
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.34,
-     "intr_rate2": 3.34
+     "intr_rate": 3.44,
+     "intr_rate2": 3.44
     },
     {
      "save_trm": 6,
@@ -3730,8 +3730,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.58,
-     "intr_rate2": 3.58
+     "intr_rate": 3.57,
+     "intr_rate2": 3.57
     }
    ],
    "best_rate": 3.63,
@@ -3888,31 +3888,31 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.25,
-     "intr_rate2": 2.5
+     "intr_rate2": 2.8
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.45,
-     "intr_rate2": 2.85
+     "intr_rate2": 3.3
     },
     {
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.5,
-     "intr_rate2": 3.1
+     "intr_rate2": 3.6
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.55,
-     "intr_rate2": 3.3
+     "intr_rate2": 3.75
     }
    ],
-   "best_rate": 3.3,
+   "best_rate": 3.75,
    "best_base_rate": 2.55,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%8B%A0%ED%95%9C%EC%9D%80%ED%96%89%20%EC%8B%A0%ED%95%9CMy%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
@@ -3938,28 +3938,28 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.25,
-     "intr_rate2": 2.5
+     "intr_rate2": 2.7
     },
     {
      "save_trm": 3,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.45,
-     "intr_rate2": 3.1
+     "intr_rate2": 3.2
     },
     {
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.5,
-     "intr_rate2": 3.4
+     "intr_rate2": 3.5
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.55,
-     "intr_rate2": 3.6
+     "intr_rate2": 3.7
     },
     {
      "save_trm": 24,
@@ -3973,10 +3973,10 @@
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
      "intr_rate": 2.6,
-     "intr_rate2": 2.6
+     "intr_rate2": 2.7
     }
    ],
-   "best_rate": 3.6,
+   "best_rate": 3.7,
    "best_base_rate": 2.55,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%8B%A0%ED%95%9C%EC%9D%80%ED%96%89%20%EC%8F%A0%ED%8E%B8%ED%95%9C%20%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
@@ -4565,6 +4565,30 @@
  ],
  "news": [
   {
+   "title": "BNK경남은행, 창원 청년 자산형성 지원…최고 연 7% 적금 출시 - 쿠키뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15Qm5lZ0ljcGpyVUtoWUNvZEpudGNlSFE1MnBUeHNMRkRaQXo3SEVXWjhCdnhqejNEMlpWLXM5dXdNZDd2bXlwUVExeHZMMHYwM0NTdThzU2V1Uy1HYzN2WWVOUQ?oc=5",
+   "source": "쿠키뉴스",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "BNK경남은행, 창원시와 청년 자산형성 지원…최고 연 7% 적금 출시 - 팝콘뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uaU56WmpMU1VxOXA3RTlaRUg1LXFDVzN0YVFHRTJ0VTIxLU93aGR3ME1WVTEyUXp5Y2RUa080aFZDM2lncUc4eDRFQnZXbEFjVUNxbGFfV1V4ZjlDOUlaNERac0RsblpQaWlOZ2530gFyQVVfeXFMT1B5UGJ5NDlzUDlCMnJlQTBvQ2tZTm1sa2ZBVjRZdWx4bkU5M191UFJEWDM2MVpXMHYyc295VVUtR1R1ZlAwNTJrRHprS3JDUlN2eEpRYndna2hYUkRfdDVsQzkyMTZkbzRKWW9aMkx4d0Zn?oc=5",
+   "source": "팝콘뉴스",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "소득만 입금하면 최고 연 7%…신한은행 '모두의적금' 출시 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xTGlvUFNFanpoMUpoalU2TnJmVjVuNFFxSG1kUWRpeEsyU1pwYnF6OE93T3N0NGl5UE5ScVh2N05MTkZONnZpbG0yY3pQZ09ycHBKR09UMVVSNGE1NDYwWERRSjloX0RkSDNmN25R?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-09"
+  },
+  {
+   "title": "하나은행, 미성년자 전용 적금 내년 출시…신생아 특별 우대 - 금융경제신문",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WczR4NU9ZNzBNVV8xXzduUmRiN1doUExwdTllX096UkVneTFuWFlVSkFFUmsybTJLQkVDb3J5c3ItZk9SY1o0WlRCSlc1NVYtSnduamVjSmlnRE94SmlmYU1RYkdmUjBDQjRhOHhiQdIBb0FVX3lxTE1WczR4NU9ZNzBNVV8xXzduUmRiN1doUExwdTllX096UkVneTFuWFlVSkFFUmsybTJLQkVDb3J5c3ItZk9SY1o0WlRCSlc1NVYtSnduamVjSmlnRE94SmlmYU1RYkdmUjBDQjRhOHhiQQ?oc=5",
+   "source": "금융경제신문",
+   "date": "2026-12-09"
+  },
+  {
    "title": "BNK경남은행 청년 적금 출시… 월 15만원 저축하면 창원시도 15만원 - 천지일보",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycV9qZEhXWlpHalZMRVhvc0ZMNWQ0djhKSXJ3TG9RbDJ6YVdkc05xWXpwZy0wY21USWJjd2ctQ2NCQmdPTFlYLUcxeGxlLTh4dXRMTXVUdmR3a1N5di1hay1wTkNZMTJDUEE?oc=5",
    "source": "천지일보",
@@ -4611,37 +4635,9 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWYkhaeVNVYmRwV0taRG16RUdtMndBZ0VweWFjRndjWDZTRGdubW9ZYWI4aWMwdjRHN1VBa2c4SF9tbERvRy0ySkhrbUpIeEV2bG9wc20tY1JOSTdhTUxxaDlTcm1ROUhVNFdjYTAya1k?oc=5",
    "source": "투데이코리아",
    "date": "2026-12-09"
-  },
-  {
-   "title": "하나은행, 미성년자 전용 적금 내년 1월 출시 및 기념 이벤트 진행 - 팝콘뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kU3N0clY3TlVDb2gxdFIzZlBXUFRuYmh5Ykp5cXhTUjhiT1RiLTllMEpseWJYWWJtMWppbGpyaWhRQS1oNTFZT0s1ejduOG0zbzg0XzNPcXBIX2dENmRHVjJtdUhCT0cyZEVobzFn0gFyQVVfeXFMUFNGaGVMWEJPdkQ4YTZjcGViM0QzTklONi1ER3prNTJ2dzBFOTd4cEdhMGVCYWNYbFZqemVCMjJEcG10bnJSM2Q1QVkzdlZEZWpzTkVFVDd0by00b0s5QkRHeUJ5WHhWb1p2N21Hd0V4RHJB?oc=5",
-   "source": "팝콘뉴스",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "[금융로드] “2027년 양띠 아기만을 위한 첫 통장” 하나은행, 미성년 전용 적금 출시 앞두고 사전 알림 이벤트 - 뉴스로드",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94aEtXcGxDMTQ1T0phRHNXSm1haEtCVkRLRU42QkY1Q1E4RTNLckdyNUlWRzd2YldKZEpBenFfUXlnUkk0emQzWW94REtrYS1GSHlJaE9Jc0I4RGZfRFJ2WXlSamU5WGFkQXktcdIBb0FVX3lxTE1GNk5XRHhaNi10SkFiWEExdmVoeURJby1faTlVR0prcm1UODZqR29NVHZGSE4yZjhZWGJyZlo3SVRyNF9DbTVxaTVYcVpjVDh0Vlo5UWxnS3pDNFJkT3BaSmV1ZUZlcGFDTFRBdW1JVQ?oc=5",
-   "source": "뉴스로드",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "하나은행, 신생아 우대적금 내달 출시…사전 알림 이벤트도 - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFdveDBrMVlrUF9BVUlRZ2R3THlMSHhwUnduUVdpdGFxT1l0bU5SMmh5bnI5SU1BWW1vc2RHZ0Q3YjRWckFXTXB0OTdWbUF0SWUxcWdITjlHRkh1NzY3QldnVHczSDVWRE1ScmpCS2FTbG9WNnBzTFFnTUdrSXg1QXl3?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "하나은행, 미성년자 적금 출시 사전 이벤트 - 신아일보",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vYWIwQUdudnhwUlN5T1pyS1E0RVRQdlh5QVE5cG8xWU1yQjFOeHZDaXlSUlV4QjJudFFTT21MVXFsUFdUNHFCMTZUb3NpelE0WVh4bUthY2ZwOEVMbl9YY0ZRQWhCLWRfT0VELWFULXo?oc=5",
-   "source": "신아일보",
-   "date": "2026-12-09"
   }
  ],
  "news_seen": [
-  "aa93b0e078224310",
-  "c70ceedd81ef199d",
-  "938c1ac87b7b8c2d",
-  "8873e4fd8e73cb57",
   "5f4f80f9fcba50bf",
   "4f086309c0773bc7",
   "a2f2bbe3fd0796cd",
@@ -5437,7 +5433,11 @@
   "0c2c95f8443989cf",
   "a25591ca3aaffc1a",
   "6cafb889a73e5302",
-  "7abbcc136e3475f1"
+  "7abbcc136e3475f1",
+  "9c040132e2a42add",
+  "b31a0de2d55e145a",
+  "637243c4d0122a96",
+  "4763ae7e29a9ed7e"
  ],
  "news_seeded": true,
  "news_products": [
@@ -5446,14 +5446,20 @@
    "name": "모두의적금",
    "norm": "모두의적금",
    "rate": 7.0,
-   "first_news": "2026-12-10",
-   "count": 1,
+   "first_news": "2026-12-09",
+   "count": 2,
    "articles": [
     {
      "title": "소득만 입금하면 최고 연 7%…신한은행 '모두의적금' 출시 - TradingView",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WYjk5MWctTjM2LXZKYml3ZDA1QWo0NmUxcGdmMmZ0bnpIaW16Sk5POGRKVUJYazVpM29NcmZQdnVPOUtEOXo0QVZzelQ4bGVNcWNjUmdiZkl4WW5UNW0tZ1BJQ2tjLV94aXFEbU9R?oc=5",
      "source": "TradingView",
      "date": "2026-12-10"
+    },
+    {
+     "title": "소득만 입금하면 최고 연 7%…신한은행 '모두의적금' 출시 - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xTGlvUFNFanpoMUpoalU2TnJmVjVuNFFxSG1kUWRpeEsyU1pwYnF6OE93T3N0NGl5UE5ScVh2N05MTkZONnZpbG0yY3pQZ09ycHBKR09UMVVSNGE1NDYwWERRSjloX0RkSDNmN25R?oc=5",
+     "source": "TradingView",
+     "date": "2026-12-09"
     }
    ],
    "in_disclosure": false
