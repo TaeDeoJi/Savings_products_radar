@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 16:33",
+ "updated_at": "2026-12-13 08:55",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -4565,6 +4565,12 @@
  ],
  "news": [
   {
+   "title": "하나은행, 2027년 신생아·미성년자 위한 맞춤 신상품 적금 출시 사전 알림 이벤트 진행! - 디지털비즈온",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13ZXFSQmlPMnNxUXRBYzE4RWxLNzVOX0kxUm81bDlXbGMxQWZwMmpmZGRQQi1aZDVXazY4c21hUHNXLTdMT0N6V3ZXdml1Ynp5cXpoYV95ZW93SEozMW5EVkQ5RHVTb2xJN0NxR2pkdmJJd9IBdEFVX3lxTE5hQ1AwOWgxWHBtYVgzSmEzSlFsSE9BX285WjJ6WDBxQk1TYU5vbUNZcWNWQnJub24yQ2Vldm80Zk9qbnlzT1FXRjJoT2NpdWRFMVo2YldMbVk3Y2ZKMWZURWtkVDFEMjVETDdFVlE5Wks4UmFS?oc=5",
+   "source": "디지털비즈온",
+   "date": "2026-12-12"
+  },
+  {
    "title": "하나은행, 2027년 신생아·미성년자 위한 맞춤 신상품 적금 출시 사전 알림 이벤트 진행! - 인천타임스",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZmlXakJkZFF1ZE9vLWNIbi1vTFozSFFNS05PYjJiZGpZMEJENnZPRjZRRWFIYnVWdjc4N3RQRGw0UnUwSnNtQ3B0cjdISjRQRnVUcDNR?oc=5",
    "source": "인천타임스",
@@ -4629,16 +4635,9 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WYjk5MWctTjM2LXZKYml3ZDA1QWo0NmUxcGdmMmZ0bnpIaW16Sk5POGRKVUJYazVpM29NcmZQdnVPOUtEOXo0QVZzelQ4bGVNcWNjUmdiZkl4WW5UNW0tZ1BJQ2tjLV94aXFEbU9R?oc=5",
    "source": "TradingView",
    "date": "2026-12-10"
-  },
-  {
-   "title": "하나은행, 맞춤 신상품 적금 출시 사전 알림 이벤트 진행 - 우먼컨슈머",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVzVpTG41dzJkbjVDcXV2OXFScFVKU2NDV1Y5aEwzREtybWp2NUNiVl9ZVmttNUJZOFliWEgwTnR3YkdFd2hDYTRsYWpZMlFaa0ZFZ2p6UmtjOE9XN0huX0xTd19NZXB1aXlj?oc=5",
-   "source": "우먼컨슈머",
-   "date": "2026-12-10"
   }
  ],
  "news_seen": [
-  "de3337e05796c22f",
   "202024e23949762e",
   "8e2264867e561d3c",
   "4fd983f28b2c22e0",
@@ -5437,7 +5436,8 @@
   "4763ae7e29a9ed7e",
   "e67cfe601606b2f3",
   "7dfa7a4527f57516",
-  "67c8ad9308c37dc0"
+  "67c8ad9308c37dc0",
+  "fa34ca83412ee578"
  ],
  "news_seeded": true,
  "news_products": [
