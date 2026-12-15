@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 07:14",
+ "updated_at": "2026-12-16 01:36",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -1705,8 +1705,8 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "자유적립식",
-     "intr_rate": 3.46,
-     "intr_rate2": 4.26
+     "intr_rate": 3.45,
+     "intr_rate2": 4.25
     },
     {
      "save_trm": 24,
@@ -1723,8 +1723,8 @@
      "intr_rate2": 3.5
     }
    ],
-   "best_rate": 4.26,
-   "best_base_rate": 3.46,
+   "best_rate": 4.25,
+   "best_base_rate": 3.45,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20NH%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%81%EA%B8%88",
    "first_seen": "2026-07-10",
@@ -2701,12 +2701,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.95,
-     "intr_rate2": 4.15
+     "intr_rate": 4.05,
+     "intr_rate2": 4.25
     }
    ],
-   "best_rate": 4.15,
-   "best_base_rate": 3.95,
+   "best_rate": 4.25,
+   "best_base_rate": 4.05,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C%EC%B0%A8%ED%83%80%EB%93%9C%EC%9D%80%ED%96%89%20e-%EA%B7%B8%EB%A6%B0%EC%84%B8%EC%9D%B4%EB%B8%8C%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -2987,26 +2987,26 @@
      "save_trm": 12,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.27,
-     "intr_rate2": 3.47
+     "intr_rate": 3.25,
+     "intr_rate2": 3.45
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.99,
-     "intr_rate2": 3.19
+     "intr_rate": 2.97,
+     "intr_rate2": 3.17
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "복리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.75,
-     "intr_rate2": 2.95
+     "intr_rate": 2.72,
+     "intr_rate2": 2.92
     }
    ],
-   "best_rate": 3.47,
-   "best_base_rate": 3.27,
+   "best_rate": 3.45,
+   "best_base_rate": 3.25,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EB%AF%B8%EC%A6%88%EC%9B%94%EB%B3%B5%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3030,8 +3030,8 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.57,
-     "intr_rate2": 2.67
+     "intr_rate": 2.59,
+     "intr_rate2": 2.69
     },
     {
      "save_trm": 3,
@@ -3044,33 +3044,33 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.21,
-     "intr_rate2": 3.31
+     "intr_rate": 3.2,
+     "intr_rate2": 3.3
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.17,
-     "intr_rate2": 3.37
+     "intr_rate": 3.15,
+     "intr_rate2": 3.35
     },
     {
      "save_trm": 24,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.89,
-     "intr_rate2": 3.09
+     "intr_rate": 2.87,
+     "intr_rate2": 3.07
     },
     {
      "save_trm": 36,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 2.65,
-     "intr_rate2": 2.85
+     "intr_rate": 2.62,
+     "intr_rate2": 2.82
     }
    ],
-   "best_rate": 3.37,
-   "best_base_rate": 3.17,
+   "best_rate": 3.35,
+   "best_base_rate": 3.15,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%AA%A8%EC%95%84Dream%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3094,12 +3094,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.17,
-     "intr_rate2": 3.67
+     "intr_rate": 3.15,
+     "intr_rate2": 3.65
     }
    ],
-   "best_rate": 3.67,
-   "best_base_rate": 3.17,
+   "best_rate": 3.65,
+   "best_base_rate": 3.15,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EC%9D%80%ED%96%89%20%EA%B5%BF%EC%8A%A4%ED%83%80%ED%8A%B8%EC%98%88%EA%B8%88",
    "first_seen": "2026-07-31",
@@ -3659,15 +3659,15 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.6,
-     "intr_rate2": 3.6
+     "intr_rate": 3.59,
+     "intr_rate2": 3.59
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.49,
-     "intr_rate2": 3.49
+     "intr_rate": 3.47,
+     "intr_rate2": 3.47
     },
     {
      "save_trm": 24,
@@ -3684,8 +3684,8 @@
      "intr_rate2": 3.08
     }
    ],
-   "best_rate": 3.6,
-   "best_base_rate": 3.6,
+   "best_rate": 3.59,
+   "best_base_rate": 3.59,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EB%8D%94%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%8B%A4%EC%84%B8%EA%B8%88%EB%A6%AC%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -3709,8 +3709,8 @@
      "save_trm": 1,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.0,
-     "intr_rate2": 3.0
+     "intr_rate": 3.01,
+     "intr_rate2": 3.01
     },
     {
      "save_trm": 3,
@@ -3723,19 +3723,19 @@
      "save_trm": 6,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.63,
-     "intr_rate2": 3.63
+     "intr_rate": 3.62,
+     "intr_rate2": 3.62
     },
     {
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.53,
-     "intr_rate2": 3.53
+     "intr_rate": 3.51,
+     "intr_rate2": 3.51
     }
    ],
-   "best_rate": 3.63,
-   "best_base_rate": 3.63,
+   "best_rate": 3.62,
+   "best_base_rate": 3.62,
    "best_term": 6,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20IBK%EA%B5%B4%EB%A6%AC%EA%B8%B0%ED%86%B5%EC%9E%A5%28%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88%29",
    "first_seen": "2026-07-31",
@@ -4272,12 +4272,12 @@
      "save_trm": 12,
      "intr_rate_type_nm": "단리",
      "rsrv_type_nm": "",
-     "intr_rate": 3.91,
-     "intr_rate2": 3.91
+     "intr_rate": 3.85,
+     "intr_rate2": 3.85
     }
    ],
-   "best_rate": 3.91,
-   "best_base_rate": 3.91,
+   "best_rate": 3.85,
+   "best_base_rate": 3.85,
    "best_term": 12,
    "naver_url": "https://search.naver.com/search.naver?query=%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%BC%80%EC%9D%B4%EB%B1%85%ED%81%AC%20%EB%82%B4%EB%A7%98%EB%8C%80%EB%A1%9C%20%EC%9D%B4%EC%9E%90%EB%B0%9B%EB%8A%94%20%EC%A0%95%EA%B8%B0%EC%98%88%EA%B8%88",
    "first_seen": "2026-10-01",
@@ -4565,6 +4565,12 @@
  ],
  "news": [
   {
+   "title": "하나은행, ‘2027년 미성년자 전용 적금’ 출시 사전 이벤트 시작 - 사회적경제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GLU5kbzB5ZmdRWXhZWkw2R3h3S2stcXptd2pHUVRsLWFPdWRRcE91UndLOFdkalU5X0V4aVo0cw?oc=5",
+   "source": "사회적경제뉴스",
+   "date": "2026-12-15"
+  },
+  {
    "title": "SBI저축은행, 무주택자·취약계층 위한 年 8% 적금 출시 - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVkE1TnFfa2xEUlJQclJjSHE1TXRlalFvdnRLYUdmY2VrcFJtamR1ZHg3SFB2bm5QcXJGTDNpNW1jTGVhdjJLT0MwMXVTOFF2U0tZRDRjM0d0dDhqSWdFOXBxWXMzY2Ji?oc=5",
    "source": "TradingView",
@@ -4629,16 +4635,9 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45aDNfUmV2andhU0RHcW1NeGFjNlgwZHhFUnN5VGZ1WnNNanI4UEhEWS0takJXa0tUUTEyRWRJeGM0ZVE1ZTN1S0tmTlJ2bEpSa25NU3VZUXlZcmlmNnJZenRpeGlIVmFFMlE?oc=5",
    "source": "월요신문",
    "date": "2026-12-10"
-  },
-  {
-   "title": "하나은행, 미성년자 전용 적금 출시 사전 알림 이벤트 - 한국금융경제신문",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RDNOTXEzb2NEdDNfalUzLTlfSXd2blBLSVYyMUNfQUZJdk1IYXlWa3BGVkJFNHB2RElianVrY0wtYlF3NkVpQXVVMjllRTduZkVDUWhfaTBXX3c0a1EyRHA2bUsyS0J4d05ZQdIBcEFVX3lxTE1rbDZOSFB1c1pGOV9xbXpkX1NKOFRLMFBLZUxEUklEYnF4NHRiQk9odElhV3g3SjNMYmNmMWtjdzBhRkR5cVZIbVNfcEY1Mm5rWHZiU0xVOHJOSFF3WTc0UWRGdjdxbzZsMUJGb0U0Vkc?oc=5",
-   "source": "한국금융경제신문",
-   "date": "2026-12-10"
   }
  ],
  "news_seen": [
-  "8e2264867e561d3c",
   "4fd983f28b2c22e0",
   "cf68de620b3fb952",
   "b03f32c7f8949838",
@@ -5437,10 +5436,28 @@
   "7dfa7a4527f57516",
   "67c8ad9308c37dc0",
   "fa34ca83412ee578",
-  "4b47081a4d686e55"
+  "4b47081a4d686e55",
+  "aa4c325be21f5c7c"
  ],
  "news_seeded": true,
  "news_products": [
+  {
+   "bank": "하나은행",
+   "name": "2027년 미성년자 전용 적금",
+   "norm": "2027년미성년자전용적금",
+   "rate": null,
+   "first_news": "2026-12-15",
+   "count": 1,
+   "articles": [
+    {
+     "title": "하나은행, ‘2027년 미성년자 전용 적금’ 출시 사전 이벤트 시작 - 사회적경제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GLU5kbzB5ZmdRWXhZWkw2R3h3S2stcXptd2pHUVRsLWFPdWRRcE91UndLOFdkalU5X0V4aVo0cw?oc=5",
+     "source": "사회적경제뉴스",
+     "date": "2026-12-15"
+    }
+   ],
+   "in_disclosure": false
+  },
   {
    "bank": "신한은행",
    "name": "모두의적금",
@@ -5988,23 +6005,6 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWl9kNE56SU1ydnowQXdTc0Z2QzlpdnVkVGdSTGdFa3k0UXdTVzd5cmgyQ1pDSUh1aWcyZm5KbFJnVGxhUUVodUlFMnNad2xpeUs3c2ZydVZjZUNWUGthZFJCRnJlZE1GWHpF?oc=5",
      "source": "BBS불교방송",
      "date": "2026-10-30"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "수협은행",
-   "name": "Sh해양플라스틱Zero!예·적금",
-   "norm": "Sh해양플라스틱Zero!예·적금",
-   "rate": null,
-   "first_news": "2026-10-29",
-   "count": 1,
-   "articles": [
-    {
-     "title": "Sh수협은행, ‘Sh해양플라스틱Zero!예·적금’ 등 해양특화 상품 2종 리뉴얼 출시 - 어업in수산",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpY0FPdTlGSU5YLWJja2pLUUJHa191c2t6WUpjSXozdlBpN3RxdVFFcEhRTjhWXzR1ZVNPVVIxUDJHNm55bTU1ZEZwR3hNQTZ3eWZBeFZCRWtIUDhTdTRPTGFSd19ESUp4T3FIdW9fMA?oc=5",
-     "source": "어업in수산",
-     "date": "2026-10-29"
     }
    ],
    "in_disclosure": false
