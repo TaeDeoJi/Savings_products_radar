@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 04:37",
+ "updated_at": "2026-12-19 08:30",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -4565,6 +4565,12 @@
  ],
  "news": [
   {
+   "title": "[보도자료] 특판 예적금 가입 시 우대금리 조건을 꼼꼼하게 확인하세요! - 서울Pn",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XRTNNZVpwbEdlMEhhazZUYVBnbTZlS3QwZXlCeEJQYXNMaC1leU1RVDZtU0RKNGtJRzVGV05DWUZMWHMxN25Majc3SV92dlVsaFIzZllyVXFwTGRFQ0VTc0ZicWRPYkhTbjh6STU3UUpvbVEwMzFPbG5qaw?oc=5",
+   "source": "서울Pn",
+   "date": "2026-12-18"
+  },
+  {
    "title": "\"여행비 얼마씩 모으면 돼?\"…카뱅, AI 목표적금 출시 - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNVGExSUwzVEFaSmdOdUhQLWVScXhoTjRLd0N1NzB5WFVNSm85cFpkT0NlaGVGLVVwM3htYm5Xb2I0dXYyNEJxMFBzZTFJdE1heDBsTVFWcTZneHAtd2xuWElFVU5NckZK?oc=5",
    "source": "TradingView",
@@ -4629,16 +4635,9 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WczR4NU9ZNzBNVV8xXzduUmRiN1doUExwdTllX096UkVneTFuWFlVSkFFUmsybTJLQkVDb3J5c3ItZk9SY1o0WlRCSlc1NVYtSnduamVjSmlnRE94SmlmYU1RYkdmUjBDQjRhOHhiQdIBb0FVX3lxTE1WczR4NU9ZNzBNVV8xXzduUmRiN1doUExwdTllX096UkVneTFuWFlVSkFFUmsybTJLQkVDb3J5c3ItZk9SY1o0WlRCSlc1NVYtSnduamVjSmlnRE94SmlmYU1RYkdmUjBDQjRhOHhiQQ?oc=5",
    "source": "금융경제신문",
    "date": "2026-12-09"
-  },
-  {
-   "title": "BNK경남은행 청년 적금 출시… 월 15만원 저축하면 창원시도 15만원 - 천지일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycV9qZEhXWlpHalZMRVhvc0ZMNWQ0djhKSXJ3TG9RbDJ6YVdkc05xWXpwZy0wY21USWJjd2ctQ2NCQmdPTFlYLUcxeGxlLTh4dXRMTXVUdmR3a1N5di1hay1wTkNZMTJDUEE?oc=5",
-   "source": "천지일보",
-   "date": "2026-12-10"
   }
  ],
  "news_seen": [
-  "cf68de620b3fb952",
   "b03f32c7f8949838",
   "52ecbdbbe0ec7ee3",
   "8a7d252f7dbd3415",
@@ -5437,7 +5436,8 @@
   "fa34ca83412ee578",
   "4b47081a4d686e55",
   "aa4c325be21f5c7c",
-  "500373f9fbf445c3"
+  "500373f9fbf445c3",
+  "7b412ef3f27d0f42"
  ],
  "news_seeded": true,
  "news_products": [
