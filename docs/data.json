@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 20:16",
+ "updated_at": "2026-12-23 04:04",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -4565,6 +4565,12 @@
  ],
  "news": [
   {
+   "title": "1.1.1. 제주은행, ‘제주 상생포용적금’ 출시 - 일간제주",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERjJOYmFZb0tKeG43dWNzeTBteXc4dTUtN29zemlCdFBZaS1xUkl1U0NaSXZrOUpTaDROZF9naHpZdnktUmRSOU5kWkNuWWl1VW5EcWo4R1lyWkltMjFYR1A3V2FsWWxxbGNEZg?oc=5",
+   "source": "일간제주",
+   "date": "2026-12-22"
+  },
+  {
    "title": "하나금융, 대전·충청 서민금융 복합지원센터 개소…연 100억 대출·최고 연 7.5% 특판 적금 - 서울뉴스통신",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xNGdKNnpnX1RlWGFfcXNYUGRHVGxoeGZZNmp5ME83MjV1UGk3SVhMazZ5YThxZWE4V003dFdEVUhKMXJYU3dPSnp5RVRRVGNuUlFLaEtUeGkxVWdMZ2RoNk9UR0R0MnBrcTdPSw?oc=5",
    "source": "서울뉴스통신",
@@ -4629,16 +4635,9 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWcnFHWWRmUHpCRF9kQ1lCUHB6UDhOMFZqQlJpNEV6SndHTEJjSHp1b3RDa3VlaXlfRjdHOGhjZ09WeXhuNUpSb0lzb3p3U081R19kWlpCQU14Tjd0Vm8yUGZvbl9hOEtJalBhRA?oc=5",
    "source": "나눔경제뉴스",
    "date": "2026-12-12"
-  },
-  {
-   "title": "하나은행, 2027년 맞춤형 적금 상품 출시 - 뉴스브라이트",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aeHpvellxTV9FTVpLRXQ4NmUyems4LS1ES3B1LXdoYkZOYldfanRNYW11dm9ENmJ3allOZUpnU3pwZkg0bDZFRGZzb1BoQ25vdjh0eGlGT2c3TjlRenVocGJmT0ZPdWtLQnFHTA?oc=5",
-   "source": "뉴스브라이트",
-   "date": "2026-12-11"
   }
  ],
  "news_seen": [
-  "04f32d43ffb3b29a",
   "a2d022be46baf6cb",
   "de4cea5d36585a1f",
   "e32606e497fcb628",
@@ -5437,10 +5436,28 @@
   "7a5881dc10ed19bc",
   "10c54ca6c75ef487",
   "fe3c7154a059c703",
-  "aed3ba78b8696f45"
+  "aed3ba78b8696f45",
+  "973d00a60a982ed0"
  ],
  "news_seeded": true,
  "news_products": [
+  {
+   "bank": "제주은행",
+   "name": "제주 상생포용적금",
+   "norm": "제주상생포용적금",
+   "rate": null,
+   "first_news": "2026-12-22",
+   "count": 1,
+   "articles": [
+    {
+     "title": "1.1.1. 제주은행, ‘제주 상생포용적금’ 출시 - 일간제주",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERjJOYmFZb0tKeG43dWNzeTBteXc4dTUtN29zemlCdFBZaS1xUkl1U0NaSXZrOUpTaDROZF9naHpZdnktUmRSOU5kWkNuWWl1VW5EcWo4R1lyWkltMjFYR1A3V2FsWWxxbGNEZg?oc=5",
+     "source": "일간제주",
+     "date": "2026-12-22"
+    }
+   ],
+   "in_disclosure": false
+  },
   {
    "bank": "카카오뱅크",
    "name": "목표적금",
@@ -5952,41 +5969,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBveG1MczJUc3hnRTJqVllnb2c3VWlBZjBBV0ZrZnNUM0VGR3ltVEhwLXhBV01aU0RPQ3k5dTJkYk13dk5ndWNTVmpiSTFwREJ6RzZRbHdtMzZ4NC05NkJoQmdkaHpReml3UGtMUg?oc=5",
      "source": "나남뉴스",
      "date": "2026-11-07"
-    }
-   ],
-   "in_disclosure": false
-  },
-  {
-   "bank": "부산은행",
-   "name": "우승기원적금",
-   "norm": "우승기원적금",
-   "rate": 4.9,
-   "first_news": "2026-11-06",
-   "count": 34,
-   "articles": [
-    {
-     "title": "[부산소식]부산은행, BNK썸농구단 우승기원적금 출시 등 - 뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FV3J2aHFEc0FKSFpmNHJYaTZpQVZGX0lQYURRRXlEQzZMd0RJY3RTM2F2UVNSelJibWZ1WXlnVHBzaGJYRVRudnR0UkNxejM2NEFNcl91Y21leVJ6dTdUMjQxWTdiUXZDWkZ0OEctNV9LMnBwSmw2R9IBeEFVX3lxTE9FV3J2aHFEc0FKSFpmNHJYaTZpQVZGX0lQYURRRXlEQzZMd0RJY3RTM2F2UVNSelJibWZ1WXlnVHBzaGJYRVRudnR0UkNxejM2NEFNcl91Y21leVJ6dTdUMjQxWTdiUXZDWkZ0OEctNV9LMnBwSmw2Rw?oc=5",
-     "source": "뉴시스",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "BNK부산은행, ‘BNK썸농구단 우승기원적금’ 출시 - 한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02SmFfMXFDMDg4REpYM3VxMUkyQkRYSVk0TGVtdjVhellDS19obTNOaGFaWEZaWEJBLXlHVFVIUG1lM2htWGV4ejNRbkZzWHBwWGQ3blF3MmExUQ?oc=5",
-     "source": "한국경제",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "부산은행 'BNK썸 농구단 우승기원적금' 출시 - 국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wOHFEMVI3QjcxNkcwYW5OcUFTcHhweXJRMjdVbXZyYldwWkhFVEVuMThCczFBX002WDR5ZGRTcjhFbTlwcWp4Z2RyNmoweFlUZXZmUWw2T28xRFR6UmlERTJjU3NZNnp1QlVBMHdR?oc=5",
-     "source": "국제뉴스",
-     "date": "2026-11-06"
-    },
-    {
-     "title": "직관하면 금리 '쑥'…부산은행, BNK썸 우승기원적금 출시 - 노컷뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVG5ESmljQ1VPR0g2V1dxLXJpaWo3Z1J4YkFUZXhiT0tGQjdhRkw5Z083S3hfeGpDQ2FxV3E2a0JLVTIza05ZdGo3QmJQUVZ3OVE?oc=5",
-     "source": "노컷뉴스",
-     "date": "2026-11-06"
     }
    ],
    "in_disclosure": false
