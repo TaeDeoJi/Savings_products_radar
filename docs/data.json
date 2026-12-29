@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 01:10",
+ "updated_at": "2026-12-29 09:54",
  "baseline": true,
  "baseline_date": "2026-07-10",
  "new_badge_days": 14,
@@ -4565,6 +4565,12 @@
  ],
  "news": [
   {
+   "title": "[단신]하나은행, 2027년생 신생아 우대금리 적금 출시 外 - 동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfeU5wNm0taEZJZVdWZVlXZ3lpdXI5eWxrYkJuVTJGOW1JWTRTeTZaaTcza1dRekdleHpvVmdHVWRxVnJ5Ui1JUDYtemZMQnI0dkQxNjVMT0duZnR5UTM3ZVl2RE5IRHp0bkZLWGcxSGRjVDJxb2fSAWZBVV95cUxPMFhNSnVVSmZ0cGxKdnBzdF9DVEh6YmhFb2NRbks0Y2pVcnhxMUhPczlrU24tYUsySDk3ZExvbHpVWndacWxablpScDdmU0kxY0d1eGFyWE1uc0pmaUxFZUZSXzZQbkE?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-29"
+  },
+  {
    "title": "출범 3년 넘은 ‘예·적금 중개 서비스‘, 25개사 중 4곳만 출시 - Chosunbiz",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzdrM0p3MldBMEpGaENwOTVqdTZuTDV4MXFWUlJ4Tk8tSzhIVnZSRlpTR2hJaE5LT0Q4bVlLbXhZUGFJNjduWmh6T1NrZ3JscF9zcTNjUVJMQ29YbnFBSEwtSEl1c3VQekpKVVpmNV9oSlhPNVlObnNnNUhjZTZwbjFadExmemczTDU0bU9rNTBON0gt0gGUAUFVX3lxTE9HN2szSncyV0EwSkZoQ3A5NWp1Nm5MNXgxcVZSUnhOTy1LOEhWdlJGWlNHaEloTktPRDhtWUtteFlQYUk2N25aaHpPU2tncmxwX3NxM2NRUkxDb1hucUFITC1ISXVzdVB6SkpVWmY1X2hKWE81WU5uc2c1SGNlNnBuMVp0TGZ6ZzNMNTRtT2s1ME43SC0?oc=5",
    "source": "Chosunbiz",
@@ -4629,16 +4635,9 @@
    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GLU5kbzB5ZmdRWXhZWkw2R3h3S2stcXptd2pHUVRsLWFPdWRRcE91UndLOFdkalU5X0V4aVo0cw?oc=5",
    "source": "사회적경제뉴스",
    "date": "2026-12-15"
-  },
-  {
-   "title": "SBI저축은행, 무주택자·취약계층 위한 年 8% 적금 출시 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVkE1TnFfa2xEUlJQclJjSHE1TXRlalFvdnRLYUdmY2VrcFJtamR1ZHg3SFB2bm5QcXJGTDNpNW1jTGVhdjJLT0MwMXVTOFF2U0tZRDRjM0d0dDhqSWdFOXBxWXMzY2Ji?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-14"
   }
  ],
  "news_seen": [
-  "9eff00a366473563",
   "2a80cf7892b4224b",
   "80318c5c97d0fe67",
   "3940633a39a328a6",
@@ -5437,7 +5436,8 @@
   "973d00a60a982ed0",
   "c49ad883b2795e4f",
   "35f8c7404525ae2c",
-  "b7d7b7b84a681a41"
+  "b7d7b7b84a681a41",
+  "a850cfac8288014f"
  ],
  "news_seeded": true,
  "news_products": [
